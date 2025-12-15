@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983333685098",
+    "project_id": "mobile-firebase-task",
+    "storage_bucket": "mobile-firebase-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983333685098:android:8dc712bbcb1f0fab340713",
+        "android_client_info": {
+          "package_name": "com.example.firebase_realtime_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs-jHxbPpmsJFS7xsxhv6kWy87NNBR9z0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
